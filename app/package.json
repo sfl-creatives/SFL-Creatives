@@ -26,12 +26,12 @@
     "leia": "onde o app procura os patches: as Releases do repositório público sfl-creatives/atualizacoes (npm run publicar). Ver app/README.md"
   },
   "dependencies": {
-    "electron-updater": "6.8.10"
+    "electron-updater": "6.8.11"
   },
   "devDependencies": {
     "@huggingface/transformers": "4.3.2",
-    "electron": "44.9.3",
-    "electron-builder": "26.17.0",
+    "electron": "45.8.2",
+    "electron-builder": "26.18.0",
     "motion": "^14.14.0",
     "three": "0.180.0"
   },
