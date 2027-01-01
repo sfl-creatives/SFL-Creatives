@@ -33,7 +33,7 @@
     "electron": "44.9.3",
     "electron-builder": "26.17.0",
     "motion": "^14.14.0",
-    "three": "0.180.0"
+    "three": "0.188.0"
   },
   "build": {
     "appId": "com.bingzhanstudios.effects",
